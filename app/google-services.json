@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "66375963239",
+    "project_id": "fir-auth-49b5d",
+    "storage_bucket": "fir-auth-49b5d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:66375963239:android:6a1b3a738ad2dd656ebac2",
+        "android_client_info": {
+          "package_name": "com.example.tesandrobaru"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAy9uAbzhn9uzRb-oCMhe7ZE32AowSGDzs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

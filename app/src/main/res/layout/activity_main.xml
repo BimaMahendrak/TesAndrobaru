@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/gambar1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/gambar1" />
+
+    <ImageView
+        android:id="@+id/gambar2"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_below="@id/gambar1"
+        android:layout_centerHorizontal="true"
+        app:srcCompat="@drawable/gambar3" />
+
+    <TextView
+        android:id="@+id/judul"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/gambar2"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:text="Laporkan Bencana di Sekitarmu"
+        android:textSize="20sp"
+        android:textColor="@color/black"
+        android:fontFamily="@font/poppinssemibold" />
+
+    <TextView
+        android:id="@+id/subjudul"
+        android:layout_width="350dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/judul"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="5dp"
+        android:fontFamily="@font/poppinsregular"
+        android:text="Jadilah mata dan telinga bagi lingkungan Anda. Laporkan kejadian bencana secara cepat dan mudah untuk membantu penanganan yang lebih efektif."
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        android:textSize="15sp" />
+
+    <Button
+        android:id="@+id/btn_started"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/subjudul"
+        android:layout_marginTop="50dp"
+        android:layout_centerHorizontal="true"
+        android:fontFamily="@font/poppinsbold"
+        android:width="300dp"
+        android:textSize="15dp"
+        android:background="@drawable/button_shape"
+        android:textColor="@color/white"
+        android:text="Get Started" />
+
+<!--    <Button-->
+<!--        android:id="@+id/btn_2"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_below="@id/btn_1"-->
+<!--        android:layout_marginTop="10dp"-->
+<!--        android:layout_centerHorizontal="true"-->
+<!--        android:fontFamily="@font/poppinsbold"-->
+<!--        android:width="300dp"-->
+<!--        android:textSize="15dp"-->
+<!--        android:background="@drawable/button_shape"-->
+<!--        android:textColor="@color/white"-->
+<!--        android:text="Register" />-->
+
+</RelativeLayout>
